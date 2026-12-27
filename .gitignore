@@ -1,0 +1,28 @@
+# Game, firmware, keys and everything generated from them stay local.
+/game/
+/fw/
+/work/
+vfs/
+/jojo-lle/lle/
+/jojo-lle/lle_spu/
+/jojo-lle/spu/
+/jojo-lle/window_icon.png
+recompiled/
+ps3ios_keys.h
+*.elf
+*.self
+*.sprx
+*.prx
+*.pkg
+*.iso
+*.dkey
+
+# Builds
+*.ipa
+build/
+build-*/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+._*
